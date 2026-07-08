@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "ga-rater-db",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "7f5a4d04-0a33-45b0-b9a9-50298237f725",
+			"database_name": "ga-rater-user-database"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
